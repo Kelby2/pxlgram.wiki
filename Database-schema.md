@@ -4,7 +4,6 @@
 username | string
 fullname | string
 email | string
-avatar_source_url | string
 session_token | string
 password_digest | string
 timestamp | datetime
@@ -14,7 +13,6 @@ timestamp | datetime
 |-|-|
 author_id | integer
 caption | string
-image_source_url | string
 timestamp | datetime
 
 ## Follows
